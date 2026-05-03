@@ -1,0 +1,20 @@
+export const stepsData = [
+  { id: 1, phase: 1, title: "Check if you are eligible to vote", icon: "✅" },
+  { id: 2, phase: 1, title: "Gather required documents (ID, address proof)", icon: "📄" },
+  { id: 3, phase: 1, title: "Register online, by mail, or in person", icon: "💻" },
+  { id: 4, phase: 1, title: "Confirm your registration is approved", icon: "👍" },
+  { id: 5, phase: 2, title: "Candidates officially declare intent to run", icon: "🙋" },
+  { id: 6, phase: 2, title: "Parties hold primaries or nominations", icon: "🤝" },
+  { id: 7, phase: 2, title: "Final candidate list (ballot) is published", icon: "📋" },
+  { id: 8, phase: 3, title: "Research candidates and their policies", icon: "🔍" },
+  { id: 9, phase: 3, title: "Watch debates and read manifestos", icon: "📺" },
+  { id: 10, phase: 3, title: "Make your voting decision", icon: "🤔" },
+  { id: 11, phase: 4, title: "Find your assigned polling station", icon: "📍" },
+  { id: 12, phase: 4, title: "Bring valid voter ID", icon: "🪪" },
+  { id: 13, phase: 4, title: "Queue and verify your identity", icon: "⏳" },
+  { id: 14, phase: 4, title: "Receive ballot or EVM access", icon: "🗳️" },
+  { id: 15, phase: 4, title: "Mark your vote privately", icon: "🤫" },
+  { id: 16, phase: 4, title: "Submit your ballot", icon: "✅" },
+  { id: 17, phase: 5, title: "Votes are counted and verified publicly", icon: "🔢" },
+  { id: 18, phase: 6, title: "Winner is certified and takes office", icon: "🏆" }
+];
